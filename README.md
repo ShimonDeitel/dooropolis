@@ -30,4 +30,6 @@ Then say: *Here is my floor plan. Stand it up with Dooropolis, I want to walk th
 
 The files here only connect an assistant to the server at `https://dooropolis.eloai.io/mcp`; nothing runs on your computer. There is no AI in the server. The assistant reads the drawing; Dooropolis does the geometry, so the same plan always gives the same building.
 
+The files here are under the MIT license. The name Dooropolis and the red door icon are not.
+
 [Privacy](https://dooropolis.eloai.io/privacy) · [Terms](https://dooropolis.eloai.io/terms) · [Help](https://dooropolis.eloai.io/help)
