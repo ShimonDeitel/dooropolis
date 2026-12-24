@@ -1,0 +1,18 @@
+{
+  "name": "dooropolis",
+  "version": "0.1.0",
+  "description": "Give your assistant a floor plan, a sketch or a wish. Dooropolis stands the building up in 3D and you walk through it, floor by floor.",
+  "author": {
+    "name": "Dooropolis",
+    "url": "https://dooropolis.eloai.io"
+  },
+  "homepage": "https://dooropolis.eloai.io",
+  "license": "MIT",
+  "keywords": [
+    "floor plan",
+    "3d",
+    "architecture",
+    "home design",
+    "walkthrough"
+  ]
+}

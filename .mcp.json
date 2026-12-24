@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dooropolis": {
+      "type": "http",
+      "url": "https://dooropolis.eloai.io/mcp"
+    }
+  }
+}

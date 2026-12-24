@@ -1,0 +1,13 @@
+{
+  "name": "dooropolis",
+  "owner": {
+    "name": "Dooropolis"
+  },
+  "plugins": [
+    {
+      "name": "dooropolis",
+      "source": "./",
+      "description": "Give your assistant a floor plan, a sketch or a wish. Dooropolis stands the building up in 3D and you walk through it, floor by floor."
+    }
+  ]
+}

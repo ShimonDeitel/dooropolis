@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.eloai.dooropolis/dooropolis",
+  "title": "Dooropolis",
+  "description": "Turn a floor plan into a 3D building you can walk through. No account, nothing to pay.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dooropolis.eloai.io",
+  "icons": [
+    {
+      "src": "https://dooropolis.eloai.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dooropolis.eloai.io/mcp"
+    }
+  ]
+}

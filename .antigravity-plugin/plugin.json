@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dooropolis",
+  "displayName": "Dooropolis",
+  "version": "0.1.0",
+  "description": "Give your assistant a floor plan, a sketch or a wish. Dooropolis stands the building up in 3D and you walk through it, floor by floor.",
+  "logo": "assets/logo.png",
+  "author": "Dooropolis"
+}
